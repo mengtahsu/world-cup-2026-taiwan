@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:49:02.001Z",
+  "updatedAt": "2026-11-29T00:03:09.314Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4728,19 +4728,19 @@
     },
     {
       "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(151)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-11-29T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
       "title": "在地美食第1季:田納西州克拉克斯維",
       "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-11-29T18:00:00+08:00",
       "channel": "277",
       "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "進擊的台灣(543)",
-      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
-      "start": "2026-11-29T18:00:00+08:00",
-      "channel": "275",
-      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4752,11 +4752,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "美食大揭密2.0第2季:黏黏好滋味",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
+      "title": "花甲少年趣旅行(164)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-11-30T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4768,11 +4768,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "智富食代(153)",
-      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "title": "花甲少年趣旅行(165)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-12-01T18:00:00+08:00",
-      "channel": "275",
-      "channelStatus": "MOD 美食星球頻道"
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4784,11 +4784,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "佳節烘焙冠軍賽第12季:節慶之樂",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
+      "title": "花甲少年趣旅行(166)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-12-02T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4800,11 +4800,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "智富食代(155)",
-      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "title": "花甲少年趣旅行(167)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-12-03T18:00:00+08:00",
-      "channel": "275",
-      "channelStatus": "MOD 美食星球頻道"
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(168)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-04T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4813,14 +4821,6 @@
       "start": "2026-12-04T18:00:00+08:00",
       "channel": "277",
       "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "智富食代(156)",
-      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
-      "start": "2026-12-04T18:00:00+08:00",
-      "channel": "275",
-      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "F1",
@@ -4833,19 +4833,19 @@
     },
     {
       "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(152)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-05T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
       "title": "大口吃肉,大口喝酒第6季:煙燻肉品",
       "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-12-05T18:00:00+08:00",
       "channel": "277",
       "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "進擊的台灣(547)",
-      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
-      "start": "2026-12-05T18:00:00+08:00",
-      "channel": "275",
-      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "F1",
@@ -4883,9 +4883,9 @@
     "modDrama": [],
     "modVariety": [
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "在地美食第1季:田納西州克拉克斯維",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(151)",
         "time": "18:00",
         "date": "2026-11-29",
         "source": "中華電信 MOD 7 日節目表",
@@ -4893,9 +4893,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "進擊的台灣(543)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "在地美食第1季:田納西州克拉克斯維",
         "time": "18:00",
         "date": "2026-11-29",
         "source": "中華電信 MOD 7 日節目表",
@@ -4913,9 +4913,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "美食大揭密2.0第2季:黏黏好滋味",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(164)",
         "time": "18:00",
         "date": "2026-11-30",
         "source": "中華電信 MOD 7 日節目表",
@@ -4933,9 +4933,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(153)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(165)",
         "time": "18:00",
         "date": "2026-12-01",
         "source": "中華電信 MOD 7 日節目表",
@@ -4945,9 +4945,9 @@
     ],
     "modSchedule": [
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "在地美食第1季:田納西州克拉克斯維",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(151)",
         "time": "18:00",
         "date": "2026-11-29",
         "source": "中華電信 MOD 7 日節目表",
@@ -4955,9 +4955,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "進擊的台灣(543)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "在地美食第1季:田納西州克拉克斯維",
         "time": "18:00",
         "date": "2026-11-29",
         "source": "中華電信 MOD 7 日節目表",
@@ -4975,9 +4975,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "美食大揭密2.0第2季:黏黏好滋味",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(164)",
         "time": "18:00",
         "date": "2026-11-30",
         "source": "中華電信 MOD 7 日節目表",
@@ -4995,9 +4995,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(153)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(165)",
         "time": "18:00",
         "date": "2026-12-01",
         "source": "中華電信 MOD 7 日節目表",
@@ -5015,9 +5015,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "佳節烘焙冠軍賽第12季:節慶之樂",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(166)",
         "time": "18:00",
         "date": "2026-12-02",
         "source": "中華電信 MOD 7 日節目表",
@@ -5035,11 +5035,21 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(155)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(167)",
         "time": "18:00",
         "date": "2026-12-03",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(168)",
+        "time": "18:00",
+        "date": "2026-12-04",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5055,11 +5065,11 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(156)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(152)",
         "time": "18:00",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5068,16 +5078,6 @@
         "channel": "277",
         "channelName": "Food Network 美食台頻道",
         "title": "大口吃肉,大口喝酒第6季:煙燻肉品",
-        "time": "18:00",
-        "date": "2026-12-05",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "進擊的台灣(547)",
         "time": "18:00",
         "date": "2026-12-05",
         "source": "中華電信 MOD 7 日節目表",
@@ -5173,8 +5173,8 @@
       "modSelector": "rules-fallback",
       "modScheduleDays": 7,
       "modDailyLimit": 4,
-      "modSelectorError": "503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE",
-      "netflixTitleMode": "map-fallback:503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE"
+      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | The operation was aborted due to timeout | retry The operation was aborted due to timeou",
+      "netflixTitleMode": "map-fallback:The operation was aborted due to timeout"
     }
   }
 }
