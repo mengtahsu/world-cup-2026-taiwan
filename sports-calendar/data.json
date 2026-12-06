@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:12:51.147Z",
+  "updatedAt": "2026-12-06T18:16:36.936Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,22 +4746,6 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "傑米的省錢料理S1(2)",
-      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:10",
-      "start": "2026-12-06T18:10:00+08:00",
-      "channel": "260",
-      "channelStatus": "MOD BBC Lifestyle Channel"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "比基尼海灘巡禮第2季:活力巴西",
-      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:14",
-      "start": "2026-12-06T18:14:00+08:00",
-      "channel": "280",
-      "channelStatus": "MOD Travel Channel"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "美食之路 (20)",
       "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
       "start": "2026-12-07T18:00:00+08:00",
@@ -4826,11 +4810,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "蓋的全美公路之旅第2季:全豬料理慶典",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
+      "title": "花甲少年趣旅行(173)",
+      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-12-11T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4842,19 +4826,35 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "大口吃肉,大口喝酒第6季:煙燻,鑲料又多汁",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2026-12-12T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "Sam Kim名廚煮意(7)",
       "subtitle": "Gemini 年輕熱門精選・tvN・18:00",
       "start": "2026-12-12T18:00:00+08:00",
       "channel": "376",
       "channelStatus": "MOD tvN"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(154)",
+      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-12T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(155)",
+      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-13T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "比基尼海灘巡禮第2季:邦迪海灘",
+      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:17",
+      "start": "2026-12-13T18:17:00+08:00",
+      "channel": "280",
+      "channelStatus": "MOD Travel Channel"
     }
   ],
   "pending": [
@@ -4883,26 +4883,6 @@
     "modDrama": [],
     "modVariety": [
       {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "比基尼海灘巡禮第2季:活力巴西",
-        "time": "18:14",
-        "date": "2026-12-06",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (20)",
-        "time": "18:00",
-        "date": "2026-12-07",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
         "channel": "376",
         "channelName": "tvN",
         "title": "大富翁世界旅行4(5)",
@@ -4923,16 +4903,6 @@
         "score": 16
       },
       {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "頂級游泳水潭祕境第1季:帛琉水母湖",
-        "time": "18:38",
-        "date": "2026-12-09",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
         "channel": "376",
         "channelName": "tvN",
         "title": "Sam Kim名廚煮意(7)",
@@ -4941,15 +4911,23 @@
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
-      }
-    ],
-    "modSchedule": [
+      },
       {
-        "channel": "260",
-        "channelName": "BBC Lifestyle Channel",
-        "title": "傑米的省錢料理S1(2)",
-        "time": "18:10",
-        "date": "2026-12-06",
+        "channel": "377",
+        "channelName": "韓國娛樂台KMTV",
+        "title": "美食之路 (20)",
+        "time": "18:00",
+        "date": "2026-12-07",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(169)",
+        "time": "18:00",
+        "date": "2026-12-07",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4957,13 +4935,15 @@
       {
         "channel": "280",
         "channelName": "Travel Channel",
-        "title": "比基尼海灘巡禮第2季:活力巴西",
-        "time": "18:14",
-        "date": "2026-12-06",
+        "title": "比基尼海灘巡禮第2季:邦迪海灘",
+        "time": "18:17",
+        "date": "2026-12-13",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
-      },
+      }
+    ],
+    "modSchedule": [
       {
         "channel": "377",
         "channelName": "韓國娛樂台KMTV",
@@ -5045,9 +5025,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "蓋的全美公路之旅第2季:全豬料理慶典",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(173)",
         "time": "18:00",
         "date": "2026-12-11",
         "source": "中華電信 MOD 7 日節目表",
@@ -5065,9 +5045,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "大口吃肉,大口喝酒第6季:煙燻,鑲料又多汁",
+        "channel": "376",
+        "channelName": "tvN",
+        "title": "Sam Kim名廚煮意(7)",
         "time": "18:00",
         "date": "2026-12-12",
         "source": "中華電信 MOD 7 日節目表",
@@ -5075,11 +5055,31 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(7)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(154)",
         "time": "18:00",
         "date": "2026-12-12",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(155)",
+        "time": "18:00",
+        "date": "2026-12-13",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "280",
+        "channelName": "Travel Channel",
+        "title": "比基尼海灘巡禮第2季:邦迪海灘",
+        "time": "18:17",
+        "date": "2026-12-13",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
