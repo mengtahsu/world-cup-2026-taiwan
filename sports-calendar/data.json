@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:18:19.985Z",
+  "updatedAt": "2026-12-08T23:47:11.809Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -1722,12 +1722,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "澳洲n Grand Prix・排位賽",
+      "subtitle": "Albert Park Grand Prix Circuit",
+      "start": "2026-03-07T05:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "MLB季後賽",
       "title": "科羅拉多洛磯 vs 洛杉磯道奇",
       "subtitle": "Camelback Ranch",
       "start": "2026-03-08T01:05:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "澳洲n Grand Prix・正賽",
+      "subtitle": "Albert Park Grand Prix Circuit",
+      "start": "2026-03-08T04:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "MLB季後賽",
@@ -1770,12 +1788,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Chinese Grand Prix・排位賽",
+      "subtitle": "Shanghai International Circuit",
+      "start": "2026-03-14T07:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "MLB季後賽",
       "title": "洛杉磯道奇 vs 芝加哥白襪",
       "subtitle": "Camelback Ranch",
       "start": "2026-03-14T20:05:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Chinese Grand Prix・正賽",
+      "subtitle": "Shanghai International Circuit",
+      "start": "2026-03-15T07:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "MLB季後賽",
@@ -1874,12 +1910,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "日本ese Grand Prix・排位賽",
+      "subtitle": "Suzuka Circuit",
+      "start": "2026-03-28T06:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "亞利桑那響尾蛇 vs 洛杉磯道奇",
       "subtitle": "UNIQLO Field at Dodger Stadium",
       "start": "2026-03-29T01:10:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "日本ese Grand Prix・正賽",
+      "subtitle": "Suzuka Circuit",
+      "start": "2026-03-29T05:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -2114,6 +2168,15 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Miami Grand Prix・排位賽",
+      "subtitle": "Miami International Autodrome",
+      "start": "2026-05-02T20:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "洛杉磯道奇 vs 聖路易紅雀",
       "subtitle": "Busch Stadium",
@@ -2128,6 +2191,15 @@
       "start": "2026-05-03T18:15:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Miami Grand Prix・正賽",
+      "subtitle": "Miami International Autodrome",
+      "start": "2026-05-03T20:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -2266,6 +2338,15 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Canadian Grand Prix・排位賽",
+      "subtitle": "Circuit Gilles Villeneuve",
+      "start": "2026-05-23T20:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "洛杉磯道奇 vs 密爾瓦基釀酒人",
       "subtitle": "American Family Field",
@@ -2280,6 +2361,15 @@
       "start": "2026-05-24T18:10:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Canadian Grand Prix・正賽",
+      "subtitle": "Circuit Gilles Villeneuve",
+      "start": "2026-05-24T20:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -2370,12 +2460,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Monaco Grand Prix・排位賽",
+      "subtitle": "Circuit de Monaco",
+      "start": "2026-06-06T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "洛杉磯天使 vs 洛杉磯道奇",
       "subtitle": "UNIQLO Field at Dodger Stadium",
       "start": "2026-06-07T02:10:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Monaco Grand Prix・正賽",
+      "subtitle": "Circuit de Monaco",
+      "start": "2026-06-07T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -2450,6 +2558,15 @@
       "channelStatus": "愛爾達體育，依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Barcelona Grand Prix・排位賽",
+      "subtitle": "Circuit de Barcelona-Catalunya",
+      "start": "2026-06-13T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "世界盃",
       "title": "卡達 vs 瑞士",
       "subtitle": "Matchday 3",
@@ -2488,6 +2605,15 @@
       "start": "2026-06-14T04:00:00.000Z",
       "channel": "200–202",
       "channelStatus": "愛爾達體育，依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Barcelona Grand Prix・正賽",
+      "subtitle": "Circuit de Barcelona-Catalunya",
+      "start": "2026-06-14T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "世界盃",
@@ -3042,6 +3168,15 @@
       "channelStatus": "愛爾達體育，依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "奧地利n Grand Prix・排位賽",
+      "subtitle": "Red Bull Ring",
+      "start": "2026-06-27T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "世界盃",
       "title": "巴拿馬 vs 英格蘭",
       "subtitle": "Matchday 17",
@@ -3096,6 +3231,15 @@
       "start": "2026-06-28T02:00:00.000Z",
       "channel": "200–202",
       "channelStatus": "愛爾達體育，依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "奧地利n Grand Prix・正賽",
+      "subtitle": "Red Bull Ring",
+      "start": "2026-06-28T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "世界盃",
@@ -3287,6 +3431,15 @@
       "timeTbd": true
     },
     {
+      "sport": "F1",
+      "title": "British Grand Prix・排位賽",
+      "subtitle": "Silverstone Circuit",
+      "start": "2026-07-04T15:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "世界盃",
       "title": "加拿大 vs 摩洛哥",
       "subtitle": "16 強",
@@ -3322,6 +3475,15 @@
       "channel": "待定",
       "channelStatus": "愛爾達 EPG 尚未指定",
       "timeTbd": true
+    },
+    {
+      "sport": "F1",
+      "title": "British Grand Prix・正賽",
+      "subtitle": "Silverstone Circuit",
+      "start": "2026-07-05T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "世界盃",
@@ -3627,6 +3789,15 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Belgian Grand Prix・排位賽",
+      "subtitle": "Circuit de Spa-Francorchamps",
+      "start": "2026-07-18T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "環法",
       "title": "環法自行車賽・第 14 站",
       "subtitle": "Mulhouse > Le Markstein Fellering",
@@ -3654,6 +3825,15 @@
       "start": "2026-07-19T00:08:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Belgian Grand Prix・正賽",
+      "subtitle": "Circuit de Spa-Francorchamps",
+      "start": "2026-07-19T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -3777,6 +3957,15 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Hungarian Grand Prix・排位賽",
+      "subtitle": "Hungaroring",
+      "start": "2026-07-25T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "環法",
       "title": "環法自行車賽・第 20 站",
       "subtitle": "Le Bourg d'Oisans > Alpe d'Huez",
@@ -3796,6 +3985,15 @@
       "start": "2026-07-25T23:15:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Hungarian Grand Prix・正賽",
+      "subtitle": "Hungaroring",
+      "start": "2026-07-26T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -4003,12 +4201,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Dutch Grand Prix・排位賽",
+      "subtitle": "Circuit Park Zandvoort",
+      "start": "2026-08-22T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "匹茲堡海盜 vs 洛杉磯道奇",
       "subtitle": "UNIQLO Field at Dodger Stadium",
       "start": "2026-08-22T23:15:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Dutch Grand Prix・正賽",
+      "subtitle": "Circuit Park Zandvoort",
+      "start": "2026-08-23T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -4099,12 +4315,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Italian Grand Prix・排位賽",
+      "subtitle": "Autodromo Nazionale di Monza",
+      "start": "2026-09-05T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "華盛頓國民 vs 洛杉磯道奇",
       "subtitle": "UNIQLO Field at Dodger Stadium",
       "start": "2026-09-06T01:10:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Italian Grand Prix・正賽",
+      "subtitle": "Autodromo Nazionale di Monza",
+      "start": "2026-09-06T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -4147,12 +4381,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Spanish Grand Prix・排位賽",
+      "subtitle": "Madring",
+      "start": "2026-09-12T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "洛杉磯道奇 vs 邁阿密馬林魚",
       "subtitle": "loanDepot park",
       "start": "2026-09-12T20:10:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Spanish Grand Prix・正賽",
+      "subtitle": "Madring",
+      "start": "2026-09-13T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -4243,12 +4495,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Azerbaijan Grand Prix・排位賽",
+      "subtitle": "Baku City Circuit",
+      "start": "2026-09-25T12:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "道奇",
       "title": "洛杉磯道奇 vs 舊金山巨人",
       "subtitle": "Oracle Park",
       "start": "2026-09-26T02:15:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Azerbaijan Grand Prix・正賽",
+      "subtitle": "Baku City Circuit",
+      "start": "2026-09-26T11:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "道奇",
@@ -4267,12 +4537,30 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
+      "sport": "F1",
+      "title": "Bahrain Grand Prix in Malaysia・排位賽",
+      "subtitle": "Sepang International Circuit",
+      "start": "2026-10-03T08:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
       "sport": "MLB季後賽",
       "title": "亞特蘭大勇士 vs 洛杉磯道奇",
       "subtitle": "UNIQLO Field at Dodger Stadium",
       "start": "2026-10-03T20:00:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Bahrain Grand Prix in Malaysia・正賽",
+      "subtitle": "Sepang International Circuit",
+      "start": "2026-10-04T07:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "MLB季後賽",
@@ -4297,6 +4585,24 @@
       "start": "2026-10-07T22:00:00Z",
       "channel": "200–202",
       "channelStatus": "愛爾達／依 EPG"
+    },
+    {
+      "sport": "F1",
+      "title": "Singapore Grand Prix・排位賽",
+      "subtitle": "Marina Bay Street Circuit",
+      "start": "2026-10-10T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "Singapore Grand Prix・正賽",
+      "subtitle": "Marina Bay Street Circuit",
+      "start": "2026-10-11T12:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "MLB季後賽",
@@ -4331,36 +4637,112 @@
       "channelStatus": "愛爾達／依 EPG"
     },
     {
-      "sport": "MOD綜藝",
-      "title": "美食之路 (21)",
-      "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
-      "start": "2026-12-08T18:00:00+08:00",
-      "channel": "377",
-      "channelStatus": "MOD 韓國娛樂台KMTV"
+      "sport": "F1",
+      "title": "United States Grand Prix・排位賽",
+      "subtitle": "Circuit of the Americas",
+      "start": "2026-10-24T21:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
-      "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(170)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-08T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "sport": "F1",
+      "title": "United States Grand Prix・正賽",
+      "subtitle": "Circuit of the Americas",
+      "start": "2026-10-25T20:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
-      "sport": "MOD綜藝",
-      "title": "未知之謎第1季:幽靈作家,歷史飛行與詭異療法",
-      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:07",
-      "start": "2026-12-08T18:07:00+08:00",
-      "channel": "280",
-      "channelStatus": "MOD Travel Channel"
+      "sport": "F1",
+      "title": "墨西哥 City Grand Prix・排位賽",
+      "subtitle": "Autódromo Hermanos Rodríguez",
+      "start": "2026-10-31T21:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
-      "sport": "MOD綜藝",
-      "title": "種豆得豆2(9)",
-      "subtitle": "Gemini 年輕熱門精選・tvN・18:45",
-      "start": "2026-12-08T18:45:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
+      "sport": "F1",
+      "title": "墨西哥 City Grand Prix・正賽",
+      "subtitle": "Autódromo Hermanos Rodríguez",
+      "start": "2026-11-01T20:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "巴西ian Grand Prix・排位賽",
+      "subtitle": "Autódromo José Carlos Pace",
+      "start": "2026-11-07T18:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "巴西ian Grand Prix・正賽",
+      "subtitle": "Autódromo José Carlos Pace",
+      "start": "2026-11-08T17:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "Las Vegas Grand Prix・排位賽",
+      "subtitle": "Las Vegas Strip Street Circuit",
+      "start": "2026-11-21T04:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "Las Vegas Grand Prix・正賽",
+      "subtitle": "Las Vegas Strip Street Circuit",
+      "start": "2026-11-22T04:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "卡達 Grand Prix・排位賽",
+      "subtitle": "Lusail International Circuit",
+      "start": "2026-11-28T18:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "卡達 Grand Prix・正賽",
+      "subtitle": "Lusail International Circuit",
+      "start": "2026-11-29T16:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "Abu Dhabi Grand Prix・排位賽",
+      "subtitle": "Yas Marina Circuit",
+      "start": "2026-12-05T14:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
+    },
+    {
+      "sport": "F1",
+      "title": "Abu Dhabi Grand Prix・正賽",
+      "subtitle": "Yas Marina Circuit",
+      "start": "2026-12-06T13:00:00Z",
+      "channel": "200–202",
+      "channelStatus": "愛爾達體育，依 EPG",
+      "timeTbd": false
     },
     {
       "sport": "MOD綜藝",
@@ -4380,35 +4762,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "頂級游泳水潭祕境第1季:帛琉水母湖",
-      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:38",
-      "start": "2026-12-09T18:38:00+08:00",
-      "channel": "280",
-      "channelStatus": "MOD Travel Channel"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "賽門戶外做晚餐第3季:煎餅與扇貝",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:50",
-      "start": "2026-12-09T18:50:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "美食之路 (23)",
       "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
       "start": "2026-12-10T18:00:00+08:00",
       "channel": "377",
       "channelStatus": "MOD 韓國娛樂台KMTV"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(172)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-10T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4420,35 +4778,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "凱蒂李的海灘美食第2季:小徑探尋",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:50",
-      "start": "2026-12-10T18:50:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "花甲少年趣旅行(173)",
       "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-12-11T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "追根探源第1季:酷的來源",
-      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:18",
-      "start": "2026-12-11T18:18:00+08:00",
-      "channel": "280",
-      "channelStatus": "MOD Travel Channel"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "多諾的即時料理S2(1)",
-      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:30",
-      "start": "2026-12-11T18:30:00+08:00",
-      "channel": "260",
-      "channelStatus": "MOD BBC Lifestyle Channel"
     },
     {
       "sport": "MOD綜藝",
@@ -4476,43 +4810,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "大口吃肉,大口喝酒第6季:河口燒烤與長柄平鍋多汁料理",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:25",
-      "start": "2026-12-12T18:25:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "未知之謎第1季:救命之鳥,廣播劇風波與訂製敞篷車",
-      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:43",
-      "start": "2026-12-12T18:43:00+08:00",
-      "channel": "280",
-      "channelStatus": "MOD Travel Channel"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(155)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-13T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "比基尼海灘巡禮第2季:邦迪海灘",
       "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:17",
       "start": "2026-12-13T18:17:00+08:00",
       "channel": "280",
       "channelStatus": "MOD Travel Channel"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "吉婭達重返義大利第3季:卡普里風味",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:50",
-      "start": "2026-12-13T18:50:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4540,19 +4842,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "夏威夷尋屋趣第8季:小夫妻的天堂育兒夢",
-      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:00",
-      "start": "2026-12-14T18:00:00+08:00",
-      "channel": "280",
-      "channelStatus": "MOD Travel Channel"
+      "title": "美食之路 (25)",
+      "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
+      "start": "2026-12-15T18:00:00+08:00",
+      "channel": "377",
+      "channelStatus": "MOD 韓國娛樂台KMTV"
     },
     {
       "sport": "MOD綜藝",
-      "title": "多諾的即時料理S2(2)",
-      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:35",
-      "start": "2026-12-14T18:35:00+08:00",
-      "channel": "260",
-      "channelStatus": "MOD BBC Lifestyle Channel"
+      "title": "大廚斷頭台:新世代第1季:新廚師新把戲",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:50",
+      "start": "2026-12-15T18:50:00+08:00",
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
     }
   ],
   "pending": [
@@ -4583,26 +4885,6 @@
       {
         "channel": "377",
         "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (21)",
-        "time": "18:00",
-        "date": "2026-12-08",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "種豆得豆2(9)",
-        "time": "18:45",
-        "date": "2026-12-08",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
         "title": "美食之路 (22)",
         "time": "18:00",
         "date": "2026-12-09",
@@ -4611,11 +4893,11 @@
         "score": 16
       },
       {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (23)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(171)",
         "time": "18:00",
-        "date": "2026-12-10",
+        "date": "2026-12-09",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4639,49 +4921,29 @@
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
+      },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "美食打卡趣(10)",
+        "time": "19:00",
+        "date": "2026-12-13",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "大廚斷頭台:新世代第1季:新廚師新把戲",
+        "time": "18:50",
+        "date": "2026-12-15",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
       }
     ],
     "modSchedule": [
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (21)",
-        "time": "18:00",
-        "date": "2026-12-08",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(170)",
-        "time": "18:00",
-        "date": "2026-12-08",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "未知之謎第1季:幽靈作家,歷史飛行與詭異療法",
-        "time": "18:07",
-        "date": "2026-12-08",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "種豆得豆2(9)",
-        "time": "18:45",
-        "date": "2026-12-08",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
       {
         "channel": "377",
         "channelName": "韓國娛樂台KMTV",
@@ -4703,39 +4965,9 @@
         "score": 16
       },
       {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "頂級游泳水潭祕境第1季:帛琉水母湖",
-        "time": "18:38",
-        "date": "2026-12-09",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "賽門戶外做晚餐第3季:煎餅與扇貝",
-        "time": "18:50",
-        "date": "2026-12-09",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
         "channel": "377",
         "channelName": "韓國娛樂台KMTV",
         "title": "美食之路 (23)",
-        "time": "18:00",
-        "date": "2026-12-10",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(172)",
         "time": "18:00",
         "date": "2026-12-10",
         "source": "中華電信 MOD 7 日節目表",
@@ -4753,40 +4985,10 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "凱蒂李的海灘美食第2季:小徑探尋",
-        "time": "18:50",
-        "date": "2026-12-10",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
         "channel": "278",
         "channelName": "亞洲旅遊台",
         "title": "花甲少年趣旅行(173)",
         "time": "18:00",
-        "date": "2026-12-11",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "追根探源第1季:酷的來源",
-        "time": "18:18",
-        "date": "2026-12-11",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "260",
-        "channelName": "BBC Lifestyle Channel",
-        "title": "多諾的即時料理S2(1)",
-        "time": "18:30",
         "date": "2026-12-11",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -4823,50 +5025,10 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "大口吃肉,大口喝酒第6季:河口燒烤與長柄平鍋多汁料理",
-        "time": "18:25",
-        "date": "2026-12-12",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "未知之謎第1季:救命之鳥,廣播劇風波與訂製敞篷車",
-        "time": "18:43",
-        "date": "2026-12-12",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(155)",
-        "time": "18:00",
-        "date": "2026-12-13",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
         "channel": "280",
         "channelName": "Travel Channel",
         "title": "比基尼海灘巡禮第2季:邦迪海灘",
         "time": "18:17",
-        "date": "2026-12-13",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "吉婭達重返義大利第3季:卡普里風味",
-        "time": "18:50",
         "date": "2026-12-13",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -4903,21 +5065,21 @@
         "score": 16
       },
       {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "夏威夷尋屋趣第8季:小夫妻的天堂育兒夢",
+        "channel": "377",
+        "channelName": "韓國娛樂台KMTV",
+        "title": "美食之路 (25)",
         "time": "18:00",
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
       {
-        "channel": "260",
-        "channelName": "BBC Lifestyle Channel",
-        "title": "多諾的即時料理S2(2)",
-        "time": "18:35",
-        "date": "2026-12-14",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "大廚斷頭台:新世代第1季:新廚師新把戲",
+        "time": "18:50",
+        "date": "2026-12-15",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4931,8 +5093,44 @@
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
       {
+        "title": "V",
+        "originalTitle": "V",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "Scare Out",
+        "originalTitle": "Scare Out",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "Crayon Shinchan the Movie: Super Hot! The Spicy Kasukabe Dancers",
+        "originalTitle": "Crayon Shinchan the Movie: Super Hot! The Spicy Kasukabe Dancers",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "The Concubine",
+        "originalTitle": "The Concubine",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
         "title": "Steps",
         "originalTitle": "Steps",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "Fist to Fist",
+        "originalTitle": "Fist to Fist",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "Busted Water Pipes",
+        "originalTitle": "Busted Water Pipes",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
@@ -4943,44 +5141,8 @@
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
       {
-        "title": "Guarding Stars",
-        "originalTitle": "Guarding Stars",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "One Year to Live, Buy a Man",
-        "originalTitle": "One Year to Live, Buy a Man",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "雙喜",
-        "originalTitle": "Double Happiness",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "Girl",
-        "originalTitle": "Girl",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "Salli",
-        "originalTitle": "Salli",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "Drop",
-        "originalTitle": "Drop",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "The Adventure",
-        "originalTitle": "The Adventure",
+        "title": "Kokuho",
+        "originalTitle": "Kokuho",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       }
@@ -5009,8 +5171,8 @@
     ],
     "meta": {
       "modSelector": "gemini",
-      "modApi": "interactions",
-      "modApiAttempt": 2,
+      "modApi": "generateContent",
+      "modApiAttempt": 1,
       "modCandidateCount": 56,
       "modScheduleDays": 7,
       "modDailyLimit": 4,
