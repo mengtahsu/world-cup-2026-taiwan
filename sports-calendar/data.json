@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:30:49.935Z",
+  "updatedAt": "2026-12-18T05:56:56.067Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,115 +4746,115 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "蓋的全美公路之旅第3季:露營車上路",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
+      "title": "智富食代(166)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-18T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
       "title": "花甲少年趣旅行(178)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2026-12-18T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
-      "title": "大口吃肉,大口喝酒第6季:狂煙與火辣漢堡",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
+      "title": "進擊的台灣(557)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-19T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
-      "title": "Sam Kim名廚煮意(7)",
-      "subtitle": "Gemini 年輕熱門精選・tvN・18:05",
-      "start": "2026-12-19T18:05:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
+      "title": "花甲少年趣旅行(156)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-19T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
-      "title": "名廚錦標賽：聖誕全明星第1季:歡樂開賽",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
+      "title": "進擊的台灣(558)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-20T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
-      "title": "美食打卡趣(16)",
-      "subtitle": "Gemini 年輕熱門精選・美食星球頻道・19:00",
-      "start": "2026-12-20T19:00:00+08:00",
+      "title": "花甲少年趣旅行(157)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-20T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "智富食代(167)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2026-12-21T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
       "title": "美食之路 (28)",
-      "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
+      "subtitle": "年輕熱門精選・韓國娛樂台KMTV・18:00",
       "start": "2026-12-21T18:00:00+08:00",
       "channel": "377",
       "channelStatus": "MOD 韓國娛樂台KMTV"
     },
     {
       "sport": "MOD綜藝",
-      "title": "Sam Kim名廚煮意(10)",
-      "subtitle": "Gemini 年輕熱門精選・tvN・18:10",
-      "start": "2026-12-21T18:10:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
+      "title": "智富食代(168)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2026-12-22T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
       "title": "燦盛這料理(11)",
-      "subtitle": "Gemini 年輕熱門精選・tvN・18:00",
+      "subtitle": "年輕熱門精選・tvN・18:00",
       "start": "2026-12-22T18:00:00+08:00",
       "channel": "376",
       "channelStatus": "MOD tvN"
     },
     {
       "sport": "MOD綜藝",
-      "title": "美食之路 (29)",
-      "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
-      "start": "2026-12-22T18:00:00+08:00",
-      "channel": "377",
-      "channelStatus": "MOD 韓國娛樂台KMTV"
+      "title": "智富食代(169)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2026-12-23T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
       "title": "美食之路 (30)",
-      "subtitle": "Gemini 年輕熱門精選・韓國娛樂台KMTV・18:00",
+      "subtitle": "年輕熱門精選・韓國娛樂台KMTV・18:00",
       "start": "2026-12-23T18:00:00+08:00",
       "channel": "377",
       "channelStatus": "MOD 韓國娛樂台KMTV"
     },
     {
       "sport": "MOD綜藝",
-      "title": "Sam Kim名廚煮意(9)",
-      "subtitle": "Gemini 年輕熱門精選・tvN・18:10",
-      "start": "2026-12-23T18:10:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
+      "title": "智富食代(170)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2026-12-24T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
-      "title": "奈潔拉的聖誕大餐：阿姆斯特丹S1(1)",
-      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:30",
-      "start": "2026-12-24T18:30:00+08:00",
-      "channel": "260",
-      "channelStatus": "MOD BBC Lifestyle Channel"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "明星主廚的廚房派對第35季:點亮佳節",
-      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:50",
-      "start": "2026-12-24T18:50:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "title": "花甲少年趣旅行(167)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-24T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     }
   ],
   "pending": [
@@ -4883,71 +4883,9 @@
     "modDrama": [],
     "modVariety": [
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "燦盛這料理(11)",
-        "time": "18:00",
-        "date": "2026-12-22",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(10)",
-        "time": "18:10",
-        "date": "2026-12-21",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (28)",
-        "time": "18:00",
-        "date": "2026-12-21",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (29)",
-        "time": "18:00",
-        "date": "2026-12-22",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(7)",
-        "time": "18:05",
-        "date": "2026-12-19",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(9)",
-        "time": "18:10",
-        "date": "2026-12-23",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      }
-    ],
-    "modSchedule": [
-      {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "蓋的全美公路之旅第3季:露營車上路",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(166)",
         "time": "18:00",
         "date": "2026-12-18",
         "source": "中華電信 MOD 7 日節目表",
@@ -4965,9 +4903,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "大口吃肉,大口喝酒第6季:狂煙與火辣漢堡",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(557)",
         "time": "18:00",
         "date": "2026-12-19",
         "source": "中華電信 MOD 7 日節目表",
@@ -4975,19 +4913,91 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(7)",
-        "time": "18:05",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(156)",
+        "time": "18:00",
         "date": "2026-12-19",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "名廚錦標賽：聖誕全明星第1季:歡樂開賽",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(558)",
+        "time": "18:00",
+        "date": "2026-12-20",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(157)",
+        "time": "18:00",
+        "date": "2026-12-20",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      }
+    ],
+    "modSchedule": [
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(166)",
+        "time": "18:00",
+        "date": "2026-12-18",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(178)",
+        "time": "18:00",
+        "date": "2026-12-18",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(557)",
+        "time": "18:00",
+        "date": "2026-12-19",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(156)",
+        "time": "18:00",
+        "date": "2026-12-19",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(558)",
+        "time": "18:00",
+        "date": "2026-12-20",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(157)",
         "time": "18:00",
         "date": "2026-12-20",
         "source": "中華電信 MOD 7 日節目表",
@@ -4997,9 +5007,9 @@
       {
         "channel": "275",
         "channelName": "美食星球頻道",
-        "title": "美食打卡趣(16)",
-        "time": "19:00",
-        "date": "2026-12-20",
+        "title": "智富食代(167)",
+        "time": "18:00",
+        "date": "2026-12-21",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5015,11 +5025,11 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(10)",
-        "time": "18:10",
-        "date": "2026-12-21",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(168)",
+        "time": "18:00",
+        "date": "2026-12-22",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5035,11 +5045,11 @@
         "score": 16
       },
       {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (29)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(169)",
         "time": "18:00",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5055,30 +5065,20 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "Sam Kim名廚煮意(9)",
-        "time": "18:10",
-        "date": "2026-12-23",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "260",
-        "channelName": "BBC Lifestyle Channel",
-        "title": "奈潔拉的聖誕大餐：阿姆斯特丹S1(1)",
-        "time": "18:30",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(170)",
+        "time": "18:00",
         "date": "2026-12-24",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "明星主廚的廚房派對第35季:點亮佳節",
-        "time": "18:50",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(167)",
+        "time": "18:00",
         "date": "2026-12-24",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -5170,12 +5170,10 @@
       }
     ],
     "meta": {
-      "modSelector": "gemini",
-      "modApi": "interactions",
-      "modApiAttempt": 1,
-      "modCandidateCount": 56,
+      "modSelector": "rules-fallback",
       "modScheduleDays": 7,
       "modDailyLimit": 4,
+      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | The operation was aborted due to timeout | retry The operation was aborted due to timeou",
       "netflixTitleMode": "map-fallback:The operation was aborted due to timeout"
     }
   }
