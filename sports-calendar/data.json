@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:02:43.903Z",
+  "updatedAt": "2026-12-20T05:40:35.632Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -5173,7 +5173,7 @@
       "modSelector": "rules-fallback",
       "modScheduleDays": 7,
       "modDailyLimit": 4,
-      "modSelectorError": "503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE",
+      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | 503 {\"error\":{\"message\":\"gemini-3.5-flash is currently experiencing high demand, spikes ",
       "netflixTitleMode": "map-fallback:The operation was aborted due to timeout"
     }
   }
