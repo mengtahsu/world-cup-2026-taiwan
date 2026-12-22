@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:48:26.641Z",
+  "updatedAt": "2026-12-22T19:39:38.376Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,22 +4746,6 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "美食之路 (29)",
-      "subtitle": "年輕熱門精選・韓國娛樂台KMTV・18:00",
-      "start": "2026-12-22T18:00:00+08:00",
-      "channel": "377",
-      "channelStatus": "MOD 韓國娛樂台KMTV"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "燦盛這料理(11)",
-      "subtitle": "年輕熱門精選・tvN・18:00",
-      "start": "2026-12-22T18:00:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "美食之路 (30)",
       "subtitle": "年輕熱門精選・韓國娛樂台KMTV・18:00",
       "start": "2026-12-23T18:00:00+08:00",
@@ -4855,6 +4839,22 @@
       "start": "2026-12-28T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "智富食代(173)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2026-12-29T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "三十分鐘做晚餐第29季:在家吃大餐",
+      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
+      "start": "2026-12-29T18:00:00+08:00",
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
     }
   ],
   "pending": [
@@ -4882,26 +4882,6 @@
   "recommendations": {
     "modDrama": [],
     "modVariety": [
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (29)",
-        "time": "18:00",
-        "date": "2026-12-22",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "燦盛這料理(11)",
-        "time": "18:00",
-        "date": "2026-12-22",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
       {
         "channel": "377",
         "channelName": "韓國娛樂台KMTV",
@@ -4941,29 +4921,29 @@
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
-      }
-    ],
-    "modSchedule": [
-      {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (29)",
-        "time": "18:00",
-        "date": "2026-12-22",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
       },
       {
         "channel": "376",
         "channelName": "tvN",
-        "title": "燦盛這料理(11)",
+        "title": "行李變變變：四人一箱去旅行(10)",
         "time": "18:00",
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(171)",
+        "time": "18:00",
+        "date": "2026-12-25",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      }
+    ],
+    "modSchedule": [
       {
         "channel": "377",
         "channelName": "韓國娛樂台KMTV",
@@ -5080,6 +5060,26 @@
         "title": "智富食代(172)",
         "time": "18:00",
         "date": "2026-12-28",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(173)",
+        "time": "18:00",
+        "date": "2026-12-29",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "三十分鐘做晚餐第29季:在家吃大餐",
+        "time": "18:00",
+        "date": "2026-12-29",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
