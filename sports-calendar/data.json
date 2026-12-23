@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:39:38.376Z",
+  "updatedAt": "2026-12-23T01:46:43.484Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,19 +4746,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "美食之路 (30)",
-      "subtitle": "年輕熱門精選・韓國娛樂台KMTV・18:00",
-      "start": "2026-12-23T18:00:00+08:00",
-      "channel": "377",
-      "channelStatus": "MOD 韓國娛樂台KMTV"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "智富食代(169)",
       "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-23T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "佳節烘焙冠軍賽第12季:天降甜點",
+      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
+      "start": "2026-12-23T18:00:00+08:00",
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4778,19 +4778,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "行李變變變：四人一箱去旅行(10)",
-      "subtitle": "年輕熱門精選・tvN・18:00",
-      "start": "2026-12-25T18:00:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "智富食代(171)",
       "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-25T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "行李變變變：四人一箱去旅行(10)",
+      "subtitle": "年輕熱門精選・tvN・18:00",
+      "start": "2026-12-25T18:00:00+08:00",
+      "channel": "376",
+      "channelStatus": "MOD tvN"
     },
     {
       "sport": "MOD綜藝",
@@ -4826,19 +4826,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "大富翁世界旅行4(8)",
-      "subtitle": "年輕熱門精選・tvN・18:00",
-      "start": "2026-12-28T18:00:00+08:00",
-      "channel": "376",
-      "channelStatus": "MOD tvN"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "智富食代(172)",
       "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-28T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "吉婭達重返義大利第3季:卡普里料理",
+      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
+      "start": "2026-12-28T18:00:00+08:00",
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4883,9 +4883,9 @@
     "modDrama": [],
     "modVariety": [
       {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (30)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(169)",
         "time": "18:00",
         "date": "2026-12-23",
         "source": "中華電信 MOD 7 日節目表",
@@ -4893,9 +4893,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(169)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "佳節烘焙冠軍賽第12季:天降甜點",
         "time": "18:00",
         "date": "2026-12-23",
         "source": "中華電信 MOD 7 日節目表",
@@ -4923,9 +4923,9 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "行李變變變：四人一箱去旅行(10)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(171)",
         "time": "18:00",
         "date": "2026-12-25",
         "source": "中華電信 MOD 7 日節目表",
@@ -4933,9 +4933,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(171)",
+        "channel": "376",
+        "channelName": "tvN",
+        "title": "行李變變變：四人一箱去旅行(10)",
         "time": "18:00",
         "date": "2026-12-25",
         "source": "中華電信 MOD 7 日節目表",
@@ -4945,9 +4945,9 @@
     ],
     "modSchedule": [
       {
-        "channel": "377",
-        "channelName": "韓國娛樂台KMTV",
-        "title": "美食之路 (30)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(169)",
         "time": "18:00",
         "date": "2026-12-23",
         "source": "中華電信 MOD 7 日節目表",
@@ -4955,9 +4955,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(169)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "佳節烘焙冠軍賽第12季:天降甜點",
         "time": "18:00",
         "date": "2026-12-23",
         "source": "中華電信 MOD 7 日節目表",
@@ -4985,9 +4985,9 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "行李變變變：四人一箱去旅行(10)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(171)",
         "time": "18:00",
         "date": "2026-12-25",
         "source": "中華電信 MOD 7 日節目表",
@@ -4995,9 +4995,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(171)",
+        "channel": "376",
+        "channelName": "tvN",
+        "title": "行李變變變：四人一箱去旅行(10)",
         "time": "18:00",
         "date": "2026-12-25",
         "source": "中華電信 MOD 7 日節目表",
@@ -5045,9 +5045,9 @@
         "score": 16
       },
       {
-        "channel": "376",
-        "channelName": "tvN",
-        "title": "大富翁世界旅行4(8)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(172)",
         "time": "18:00",
         "date": "2026-12-28",
         "source": "中華電信 MOD 7 日節目表",
@@ -5055,9 +5055,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "智富食代(172)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "吉婭達重返義大利第3季:卡普里料理",
         "time": "18:00",
         "date": "2026-12-28",
         "source": "中華電信 MOD 7 日節目表",
@@ -5087,8 +5087,20 @@
     ],
     "netflix": [
       {
+        "title": "Kungfu (International Cut)",
+        "originalTitle": "Kungfu (International Cut)",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
         "title": "V",
         "originalTitle": "V",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "Proxies",
+        "originalTitle": "Proxies",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
@@ -5099,8 +5111,14 @@
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
       {
-        "title": "Log in Survival Verdict",
-        "originalTitle": "Log in Survival Verdict",
+        "title": "Bad Day",
+        "originalTitle": "Bad Day",
+        "source": "Netflix 台灣 Top 10",
+        "url": "https://www.netflix.com/tudum/top10/taiwan"
+      },
+      {
+        "title": "Give Me Some Sugah",
+        "originalTitle": "Give Me Some Sugah",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
@@ -5111,38 +5129,20 @@
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
       {
-        "title": "My Crazy Feminist Girlfriend",
-        "originalTitle": "My Crazy Feminist Girlfriend",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
         "title": "Busted Water Pipes",
         "originalTitle": "Busted Water Pipes",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
       {
-        "title": "Scare Out",
-        "originalTitle": "Scare Out",
+        "title": "Insidious: Out of the Further",
+        "originalTitle": "Insidious: Out of the Further",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       },
       {
-        "title": "Nobody",
-        "originalTitle": "Nobody",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "Bad Day",
-        "originalTitle": "Bad Day",
-        "source": "Netflix 台灣 Top 10",
-        "url": "https://www.netflix.com/tudum/top10/taiwan"
-      },
-      {
-        "title": "Steps",
-        "originalTitle": "Steps",
+        "title": "Dune",
+        "originalTitle": "Dune",
         "source": "Netflix 台灣 Top 10",
         "url": "https://www.netflix.com/tudum/top10/taiwan"
       }
@@ -5173,8 +5173,8 @@
       "modSelector": "rules-fallback",
       "modScheduleDays": 7,
       "modDailyLimit": 4,
-      "modSelectorError": "503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE",
-      "netflixTitleMode": "map-fallback:The operation was aborted due to timeout"
+      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | 503 {\"error\":{\"message\":\"gemini-3.5-flash is currently experiencing high demand, spikes ",
+      "netflixTitleMode": "map-fallback:503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE"
     }
   }
 }
