@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:01:43.805Z",
+  "updatedAt": "2026-12-26T01:47:20.026Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,11 +4746,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(158)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "進擊的台灣(562)",
+      "subtitle": "Gemini 年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-26T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "大口吃肉,大口喝酒第6季:肉食主義大改造",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
+      "start": "2026-12-26T18:00:00+08:00",
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4762,11 +4770,27 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(159)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "征服者柏特第3季:環球影城之王",
+      "subtitle": "Gemini 年輕熱門精選・Travel Channel・19:19",
+      "start": "2026-12-26T19:19:00+08:00",
+      "channel": "280",
+      "channelStatus": "MOD Travel Channel"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "名廚錦標賽：聖誕全明星第1季:贏家開心,輸家傷心",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-12-27T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "絕佳飯店：登堂入室S5(8)",
+      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:30",
+      "start": "2026-12-27T18:30:00+08:00",
+      "channel": "260",
+      "channelStatus": "MOD BBC Lifestyle Channel"
     },
     {
       "sport": "MOD綜藝",
@@ -4778,6 +4802,14 @@
     },
     {
       "sport": "MOD綜藝",
+      "title": "鮑伊娃的亞洲廚房S2(7)",
+      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・19:25",
+      "start": "2026-12-27T19:25:00+08:00",
+      "channel": "260",
+      "channelStatus": "MOD BBC Lifestyle Channel"
+    },
+    {
+      "sport": "MOD綜藝",
       "title": "大富翁世界旅行4(8)",
       "subtitle": "Gemini 年輕熱門精選・tvN・18:00",
       "start": "2026-12-28T18:00:00+08:00",
@@ -4786,19 +4818,43 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(169)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "吉婭達重返義大利第3季:卡普里料理",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-12-28T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(170)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "夏威夷尋屋趣第8季:從加拿大到大島",
+      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:20",
+      "start": "2026-12-28T18:20:00+08:00",
+      "channel": "280",
+      "channelStatus": "MOD Travel Channel"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "頂級游泳水潭祕境第3季:斐濟塔沃羅瀑布",
+      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:41",
+      "start": "2026-12-28T18:41:00+08:00",
+      "channel": "280",
+      "channelStatus": "MOD Travel Channel"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "三十分鐘做晚餐第29季:在家吃大餐",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-12-29T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "多諾居家好料理S1(3)",
+      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:30",
+      "start": "2026-12-29T18:30:00+08:00",
+      "channel": "260",
+      "channelStatus": "MOD BBC Lifestyle Channel"
     },
     {
       "sport": "MOD綜藝",
@@ -4810,6 +4866,14 @@
     },
     {
       "sport": "MOD綜藝",
+      "title": "進擊的台灣(565)",
+      "subtitle": "Gemini 年輕熱門精選・美食星球頻道・19:00",
+      "start": "2026-12-29T19:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
       "title": "佳節烘焙冠軍賽第12季:歡樂派對",
       "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-12-30T18:00:00+08:00",
@@ -4818,19 +4882,43 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(171)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-30T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "title": "多諾居家好料理S1(4)",
+      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:30",
+      "start": "2026-12-30T18:30:00+08:00",
+      "channel": "260",
+      "channelStatus": "MOD BBC Lifestyle Channel"
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(172)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "賽門戶外做晚餐第3季:燒烤回憶",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:50",
+      "start": "2026-12-30T18:50:00+08:00",
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "進擊的台灣(566)",
+      "subtitle": "Gemini 年輕熱門精選・美食星球頻道・19:00",
+      "start": "2026-12-30T19:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "搶救餐廳：最後一戰第1季:母子衝突",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2026-12-31T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "多諾居家好料理S1(5)",
+      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:25",
+      "start": "2026-12-31T18:25:00+08:00",
+      "channel": "260",
+      "channelStatus": "MOD BBC Lifestyle Channel"
     },
     {
       "sport": "MOD綜藝",
@@ -4842,17 +4930,41 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(173)",
-      "subtitle": "Gemini 年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "進擊的台灣(567)",
+      "subtitle": "Gemini 年輕熱門精選・美食星球頻道・19:00",
+      "start": "2026-12-31T19:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "蓋的全美公路之旅第3季:父親節露營區大餐",
+      "subtitle": "Gemini 年輕熱門精選・Food Network 美食台頻道・18:00",
       "start": "2027-01-01T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "277",
+      "channelStatus": "MOD Food Network 美食台頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "多諾居家好料理S1(6)",
+      "subtitle": "Gemini 年輕熱門精選・BBC Lifestyle Channel・18:30",
+      "start": "2027-01-01T18:30:00+08:00",
+      "channel": "260",
+      "channelStatus": "MOD BBC Lifestyle Channel"
     },
     {
       "sport": "MOD綜藝",
       "title": "驚喜假期第1季:佛羅倫斯",
       "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:38",
       "start": "2027-01-01T18:38:00+08:00",
+      "channel": "280",
+      "channelStatus": "MOD Travel Channel"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "驚喜假期第1季:愛丁堡",
+      "subtitle": "Gemini 年輕熱門精選・Travel Channel・18:59",
+      "start": "2027-01-01T18:59:00+08:00",
       "channel": "280",
       "channelStatus": "MOD Travel Channel"
     }
@@ -4893,21 +5005,41 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(169)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "名廚錦標賽：聖誕全明星第1季:贏家開心,輸家傷心",
         "time": "18:00",
-        "date": "2026-12-28",
+        "date": "2026-12-27",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "美食打卡趣(19)",
-        "time": "19:00",
-        "date": "2026-12-26",
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "絕佳飯店：登堂入室S5(8)",
+        "time": "18:30",
+        "date": "2026-12-27",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "鮑伊娃的亞洲廚房S2(7)",
+        "time": "19:25",
+        "date": "2026-12-27",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "吉婭達重返義大利第3季:卡普里料理",
+        "time": "18:00",
+        "date": "2026-12-28",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4921,13 +5053,15 @@
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
-      },
+      }
+    ],
+    "modSchedule": [
       {
-        "channel": "280",
-        "channelName": "Travel Channel",
-        "title": "驚喜假期第1季:佛羅倫斯",
-        "time": "18:38",
-        "date": "2027-01-01",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(562)",
+        "time": "18:00",
+        "date": "2026-12-26",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4935,19 +5069,7 @@
       {
         "channel": "277",
         "channelName": "Food Network 美食台頻道",
-        "title": "蓋的終極面試第1季:站上第一線",
-        "time": "18:50",
-        "date": "2026-12-29",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      }
-    ],
-    "modSchedule": [
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(158)",
+        "title": "大口吃肉,大口喝酒第6季:肉食主義大改造",
         "time": "18:00",
         "date": "2026-12-26",
         "source": "中華電信 MOD 7 日節目表",
@@ -4965,10 +5087,30 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(159)",
+        "channel": "280",
+        "channelName": "Travel Channel",
+        "title": "征服者柏特第3季:環球影城之王",
+        "time": "19:19",
+        "date": "2026-12-26",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "名廚錦標賽：聖誕全明星第1季:贏家開心,輸家傷心",
         "time": "18:00",
+        "date": "2026-12-27",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "絕佳飯店：登堂入室S5(8)",
+        "time": "18:30",
         "date": "2026-12-27",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -4985,6 +5127,16 @@
         "score": 16
       },
       {
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "鮑伊娃的亞洲廚房S2(7)",
+        "time": "19:25",
+        "date": "2026-12-27",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
         "channel": "376",
         "channelName": "tvN",
         "title": "大富翁世界旅行4(8)",
@@ -4995,9 +5147,9 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(169)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "吉婭達重返義大利第3季:卡普里料理",
         "time": "18:00",
         "date": "2026-12-28",
         "source": "中華電信 MOD 7 日節目表",
@@ -5005,10 +5157,40 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(170)",
+        "channel": "280",
+        "channelName": "Travel Channel",
+        "title": "夏威夷尋屋趣第8季:從加拿大到大島",
+        "time": "18:20",
+        "date": "2026-12-28",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "280",
+        "channelName": "Travel Channel",
+        "title": "頂級游泳水潭祕境第3季:斐濟塔沃羅瀑布",
+        "time": "18:41",
+        "date": "2026-12-28",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "三十分鐘做晚餐第29季:在家吃大餐",
         "time": "18:00",
+        "date": "2026-12-29",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "多諾居家好料理S1(3)",
+        "time": "18:30",
         "date": "2026-12-29",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -5025,6 +5207,16 @@
         "score": 16
       },
       {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(565)",
+        "time": "19:00",
+        "date": "2026-12-29",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
         "channel": "277",
         "channelName": "Food Network 美食台頻道",
         "title": "佳節烘焙冠軍賽第12季:歡樂派對",
@@ -5035,20 +5227,50 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(171)",
-        "time": "18:00",
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "多諾居家好料理S1(4)",
+        "time": "18:30",
         "date": "2026-12-30",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(172)",
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "賽門戶外做晚餐第3季:燒烤回憶",
+        "time": "18:50",
+        "date": "2026-12-30",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(566)",
+        "time": "19:00",
+        "date": "2026-12-30",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "搶救餐廳：最後一戰第1季:母子衝突",
         "time": "18:00",
+        "date": "2026-12-31",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "多諾居家好料理S1(5)",
+        "time": "18:25",
         "date": "2026-12-31",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -5065,10 +5287,30 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(173)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(567)",
+        "time": "19:00",
+        "date": "2026-12-31",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "277",
+        "channelName": "Food Network 美食台頻道",
+        "title": "蓋的全美公路之旅第3季:父親節露營區大餐",
         "time": "18:00",
+        "date": "2027-01-01",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "260",
+        "channelName": "BBC Lifestyle Channel",
+        "title": "多諾居家好料理S1(6)",
+        "time": "18:30",
         "date": "2027-01-01",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -5079,6 +5321,16 @@
         "channelName": "Travel Channel",
         "title": "驚喜假期第1季:佛羅倫斯",
         "time": "18:38",
+        "date": "2027-01-01",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "280",
+        "channelName": "Travel Channel",
+        "title": "驚喜假期第1季:愛丁堡",
+        "time": "18:59",
         "date": "2027-01-01",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
@@ -5171,8 +5423,8 @@
     ],
     "meta": {
       "modSelector": "gemini",
-      "modApi": "generateContent",
-      "modApiAttempt": 2,
+      "modApi": "interactions",
+      "modApiAttempt": 1,
       "modCandidateCount": 56,
       "modScheduleDays": 7,
       "modDailyLimit": 4,
