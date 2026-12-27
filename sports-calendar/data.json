@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:27:05.718Z",
+  "updatedAt": "2026-12-27T06:36:28.751Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,19 +4746,19 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(159)",
-      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-27T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
-    },
-    {
-      "sport": "MOD綜藝",
       "title": "進擊的台灣(563)",
       "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-27T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(159)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2026-12-27T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     },
     {
       "sport": "MOD綜藝",
@@ -4770,19 +4770,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(169)",
-      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "title": "智富食代(172)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
       "start": "2026-12-28T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(170)",
-      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-29T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4794,9 +4786,9 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(171)",
+      "title": "花甲少年趣旅行(170)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-30T18:00:00+08:00",
+      "start": "2026-12-29T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
     },
@@ -4810,9 +4802,9 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(172)",
+      "title": "花甲少年趣旅行(171)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2026-12-31T18:00:00+08:00",
+      "start": "2026-12-30T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
     },
@@ -4826,9 +4818,9 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(173)",
+      "title": "花甲少年趣旅行(172)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2027-01-01T18:00:00+08:00",
+      "start": "2026-12-31T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
     },
@@ -4842,9 +4834,9 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(160)",
+      "title": "花甲少年趣旅行(173)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2027-01-02T18:00:00+08:00",
+      "start": "2027-01-01T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
     },
@@ -4855,6 +4847,14 @@
       "start": "2027-01-02T18:00:00+08:00",
       "channel": "275",
       "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(160)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2027-01-02T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
     }
   ],
   "pending": [
@@ -4883,9 +4883,9 @@
     "modDrama": [],
     "modVariety": [
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(159)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(563)",
         "time": "18:00",
         "date": "2026-12-27",
         "source": "中華電信 MOD 7 日節目表",
@@ -4893,9 +4893,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "進擊的台灣(563)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(159)",
         "time": "18:00",
         "date": "2026-12-27",
         "source": "中華電信 MOD 7 日節目表",
@@ -4913,21 +4913,11 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(169)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(172)",
         "time": "18:00",
         "date": "2026-12-28",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(170)",
-        "time": "18:00",
-        "date": "2026-12-29",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4936,6 +4926,16 @@
         "channel": "275",
         "channelName": "美食星球頻道",
         "title": "智富食代(173)",
+        "time": "18:00",
+        "date": "2026-12-29",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(170)",
         "time": "18:00",
         "date": "2026-12-29",
         "source": "中華電信 MOD 7 日節目表",
@@ -4945,9 +4945,9 @@
     ],
     "modSchedule": [
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(159)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(563)",
         "time": "18:00",
         "date": "2026-12-27",
         "source": "中華電信 MOD 7 日節目表",
@@ -4955,9 +4955,9 @@
         "score": 16
       },
       {
-        "channel": "275",
-        "channelName": "美食星球頻道",
-        "title": "進擊的台灣(563)",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(159)",
         "time": "18:00",
         "date": "2026-12-27",
         "source": "中華電信 MOD 7 日節目表",
@@ -4975,21 +4975,11 @@
         "score": 16
       },
       {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(169)",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(172)",
         "time": "18:00",
         "date": "2026-12-28",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(170)",
-        "time": "18:00",
-        "date": "2026-12-29",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5007,9 +4997,9 @@
       {
         "channel": "278",
         "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(171)",
+        "title": "花甲少年趣旅行(170)",
         "time": "18:00",
-        "date": "2026-12-30",
+        "date": "2026-12-29",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5027,9 +5017,9 @@
       {
         "channel": "278",
         "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(172)",
+        "title": "花甲少年趣旅行(171)",
         "time": "18:00",
-        "date": "2026-12-31",
+        "date": "2026-12-30",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5047,9 +5037,9 @@
       {
         "channel": "278",
         "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(173)",
+        "title": "花甲少年趣旅行(172)",
         "time": "18:00",
-        "date": "2027-01-01",
+        "date": "2026-12-31",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5067,9 +5057,9 @@
       {
         "channel": "278",
         "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(160)",
+        "title": "花甲少年趣旅行(173)",
         "time": "18:00",
-        "date": "2027-01-02",
+        "date": "2027-01-01",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5078,6 +5068,16 @@
         "channel": "275",
         "channelName": "美食星球頻道",
         "title": "進擊的台灣(567)",
+        "time": "18:00",
+        "date": "2027-01-02",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(160)",
         "time": "18:00",
         "date": "2027-01-02",
         "source": "中華電信 MOD 7 日節目表",
@@ -5173,7 +5173,7 @@
       "modSelector": "rules-fallback",
       "modScheduleDays": 7,
       "modDailyLimit": 4,
-      "modSelectorError": "The operation was aborted due to timeout | retry 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary.",
+      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | 503 {\"error\":{\"message\":\"gemini-3.5-flash is currently experiencing high demand, spikes ",
       "netflixTitleMode": "map-fallback:The operation was aborted due to timeout"
     }
   }
