@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:31:42.498Z",
+  "updatedAt": "2026-12-31T23:55:21.336Z",
   "events": [
     {
       "sport": "NBA季後賽",
@@ -4746,6 +4746,14 @@
     },
     {
       "sport": "MOD綜藝",
+      "title": "智富食代(176)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2027-01-01T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
       "title": "花甲少年趣旅行(173)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2027-01-01T18:00:00+08:00",
@@ -4754,11 +4762,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "蓋的全美公路之旅第3季:父親節露營區大餐",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2027-01-01T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "title": "進擊的台灣(567)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2027-01-02T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4770,11 +4778,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "便宜吃好料第5季:佛州吃透透",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2027-01-02T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "title": "進擊的台灣(568)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2027-01-03T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4786,33 +4794,17 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "名廚錦標賽：聖誕全明星第1季:鹿死誰手",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2027-01-03T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "title": "智富食代(177)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2027-01-04T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
       "title": "花甲少年趣旅行(174)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2027-01-04T18:00:00+08:00",
-      "channel": "278",
-      "channelStatus": "MOD 亞洲旅遊台"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "食物解謎第1季:墨西哥料理",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2027-01-04T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "花甲少年趣旅行(175)",
-      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
-      "start": "2027-01-05T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
     },
@@ -4826,6 +4818,22 @@
     },
     {
       "sport": "MOD綜藝",
+      "title": "花甲少年趣旅行(175)",
+      "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
+      "start": "2027-01-05T18:00:00+08:00",
+      "channel": "278",
+      "channelStatus": "MOD 亞洲旅遊台"
+    },
+    {
+      "sport": "MOD綜藝",
+      "title": "智富食代(179)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2027-01-06T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
+    },
+    {
+      "sport": "MOD綜藝",
       "title": "花甲少年趣旅行(176)",
       "subtitle": "年輕熱門精選・亞洲旅遊台・18:00",
       "start": "2027-01-06T18:00:00+08:00",
@@ -4834,11 +4842,11 @@
     },
     {
       "sport": "MOD綜藝",
-      "title": "佳節烘焙冠軍賽第12季:復古風格",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2027-01-06T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
+      "title": "智富食代(180)",
+      "subtitle": "年輕熱門精選・美食星球頻道・18:00",
+      "start": "2027-01-07T18:00:00+08:00",
+      "channel": "275",
+      "channelStatus": "MOD 美食星球頻道"
     },
     {
       "sport": "MOD綜藝",
@@ -4847,14 +4855,6 @@
       "start": "2027-01-07T18:00:00+08:00",
       "channel": "278",
       "channelStatus": "MOD 亞洲旅遊台"
-    },
-    {
-      "sport": "MOD綜藝",
-      "title": "搶救餐廳：最後一戰第1季:魚子醬美夢",
-      "subtitle": "年輕熱門精選・Food Network 美食台頻道・18:00",
-      "start": "2027-01-07T18:00:00+08:00",
-      "channel": "277",
-      "channelStatus": "MOD Food Network 美食台頻道"
     }
   ],
   "pending": [
@@ -4883,6 +4883,16 @@
     "modDrama": [],
     "modVariety": [
       {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(176)",
+        "time": "18:00",
+        "date": "2027-01-01",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
         "channel": "278",
         "channelName": "亞洲旅遊台",
         "title": "花甲少年趣旅行(173)",
@@ -4893,11 +4903,11 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "蓋的全美公路之旅第3季:父親節露營區大餐",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(567)",
         "time": "18:00",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4913,11 +4923,11 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "便宜吃好料第5季:佛州吃透透",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(568)",
         "time": "18:00",
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4926,16 +4936,6 @@
         "channel": "278",
         "channelName": "亞洲旅遊台",
         "title": "花甲少年趣旅行(161)",
-        "time": "18:00",
-        "date": "2027-01-03",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "名廚錦標賽：聖誕全明星第1季:鹿死誰手",
         "time": "18:00",
         "date": "2027-01-03",
         "source": "中華電信 MOD 7 日節目表",
@@ -4945,6 +4945,16 @@
     ],
     "modSchedule": [
       {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(176)",
+        "time": "18:00",
+        "date": "2027-01-01",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
         "channel": "278",
         "channelName": "亞洲旅遊台",
         "title": "花甲少年趣旅行(173)",
@@ -4955,11 +4965,11 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "蓋的全美公路之旅第3季:父親節露營區大餐",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(567)",
         "time": "18:00",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4975,11 +4985,11 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "便宜吃好料第5季:佛州吃透透",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "進擊的台灣(568)",
         "time": "18:00",
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -4995,11 +5005,11 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "名廚錦標賽：聖誕全明星第1季:鹿死誰手",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(177)",
         "time": "18:00",
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5010,26 +5020,6 @@
         "title": "花甲少年趣旅行(174)",
         "time": "18:00",
         "date": "2027-01-04",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "食物解謎第1季:墨西哥料理",
-        "time": "18:00",
-        "date": "2027-01-04",
-        "source": "中華電信 MOD 7 日節目表",
-        "kind": "MOD綜藝",
-        "score": 16
-      },
-      {
-        "channel": "278",
-        "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(175)",
-        "time": "18:00",
-        "date": "2027-01-05",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
@@ -5047,17 +5037,17 @@
       {
         "channel": "278",
         "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(176)",
+        "title": "花甲少年趣旅行(175)",
         "time": "18:00",
-        "date": "2027-01-06",
+        "date": "2027-01-05",
         "source": "中華電信 MOD 7 日節目表",
         "kind": "MOD綜藝",
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "佳節烘焙冠軍賽第12季:復古風格",
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(179)",
         "time": "18:00",
         "date": "2027-01-06",
         "source": "中華電信 MOD 7 日節目表",
@@ -5067,7 +5057,17 @@
       {
         "channel": "278",
         "channelName": "亞洲旅遊台",
-        "title": "花甲少年趣旅行(177)",
+        "title": "花甲少年趣旅行(176)",
+        "time": "18:00",
+        "date": "2027-01-06",
+        "source": "中華電信 MOD 7 日節目表",
+        "kind": "MOD綜藝",
+        "score": 16
+      },
+      {
+        "channel": "275",
+        "channelName": "美食星球頻道",
+        "title": "智富食代(180)",
         "time": "18:00",
         "date": "2027-01-07",
         "source": "中華電信 MOD 7 日節目表",
@@ -5075,9 +5075,9 @@
         "score": 16
       },
       {
-        "channel": "277",
-        "channelName": "Food Network 美食台頻道",
-        "title": "搶救餐廳：最後一戰第1季:魚子醬美夢",
+        "channel": "278",
+        "channelName": "亞洲旅遊台",
+        "title": "花甲少年趣旅行(177)",
         "time": "18:00",
         "date": "2027-01-07",
         "source": "中華電信 MOD 7 日節目表",
@@ -5173,7 +5173,7 @@
       "modSelector": "rules-fallback",
       "modScheduleDays": 7,
       "modDailyLimit": 4,
-      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | 503 {\"error\":{\"message\":\"gemini-3.5-flash is currently experiencing high demand, spikes ",
+      "modSelectorError": "The operation was aborted due to timeout | retry The operation was aborted due to timeout | The operation was aborted due to timeout | retry 503 {\"error\":{\"message\":\"gemini-3.5-fla",
       "netflixTitleMode": "map-fallback:The operation was aborted due to timeout"
     }
   }
